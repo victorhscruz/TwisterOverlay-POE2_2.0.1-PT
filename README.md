@@ -18,6 +18,19 @@ O aplicativo evoluiu\! Agora contamos com recursos avançados para melhorar sua 
   * **💾 Auto-Save Instantâneo:** Seu progresso é salvo automaticamente a cada clique. Fechou o jogo? Crashed? Sem problemas, ao abrir o app tudo estará lá.
   * **🎨 Classificação por Cores:** Identifique a prioridade das missões num piscar de olhos (veja a legenda abaixo).
 
+## 🛠️ PATCH 2.0.1 - Apenas em *Português*
+
+  * **ℹ️ Botão “i” em cada objetivo:** Cada passo agora possui uma janela de detalhes com explicações completas sobre a missão.
+
+  * **🪟 Janela de Detalhes Padronizada:** Visual seguindo o estilo do overlay, sem bordas do Windows, arrastável e com título + botão de fechar próprios.
+
+  * **📏 Largura Fixa (375px):** Overlay com layout mais limpo, estável e profissional.
+
+  * **📝 Descrições Adicionadas:** Todos os passos dos Atos 1–4 e Interlúdio agora possuem área, objetivo e recompensa documentados.
+
+  * **🌐 Cluster de Redes Sociais:** Adicionada seção com atalhos rápidos para Discord, YouTube, Instagram e Mobalytics na aba Info.
+  
+
 -----
 
 ## 📋 Funcionalidades Principais
